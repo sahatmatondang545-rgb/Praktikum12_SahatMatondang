@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/D:/Kumpulan%20Projek%20Pak%20Juni/Praktikum12_DariusManurung/Praktikum12_DariusManurung/src/dao/BarangDAOImpl.java</file>
+            <file>file:/D:/Kumpulan%20Projek%20Pak%20Juni/Praktikum12_DariusManurung/Praktikum12_DariusManurung/src/dao/KategoriDAOImpl.java</file>
+            <file>file:/D:/Kumpulan%20Projek%20Pak%20Juni/Praktikum12_DariusManurung/Praktikum12_DariusManurung/src/akun/BuatAkun.java</file>
+            <file>file:/D:/Kumpulan%20Projek%20Pak%20Juni/Praktikum12_DariusManurung/Praktikum12_DariusManurung/src/akun/PasswordUtil.java</file>
+            <file>file:/D:/Kumpulan%20Projek%20Pak%20Juni/Praktikum12_DariusManurung/Praktikum12_DariusManurung/src/uji/UjiKontrakBarangDAO.java</file>
+            <file>file:/D:/Kumpulan%20Projek%20Pak%20Juni/Praktikum12_DariusManurung/Praktikum12_DariusManurung/src/tampilan/FormBarang.java</file>
+            <file>file:/D:/Kumpulan%20Projek%20Pak%20Juni/Praktikum12_DariusManurung/Praktikum12_DariusManurung/src/controller/BarangController.java</file>
+            <file>file:/D:/Kumpulan%20Projek%20Pak%20Juni/Praktikum12_DariusManurung/Praktikum12_DariusManurung/src/model/Barang.java</file>
+            <file>file:/D:/Kumpulan%20Projek%20Pak%20Juni/Praktikum12_DariusManurung/Praktikum12_DariusManurung/src/uji/UjiModelBarang.java</file>
+            <file>file:/D:/Kumpulan%20Projek%20Pak%20Juni/Praktikum12_DariusManurung/Praktikum12_DariusManurung/src/dao/KategoriDAO.java</file>
+            <file>file:/D:/Kumpulan%20Projek%20Pak%20Juni/Praktikum12_DariusManurung/Praktikum12_DariusManurung/src/dao/BarangDAO.java</file>
+            <file>file:/D:/Kumpulan%20Projek%20Pak%20Juni/Praktikum12_DariusManurung/Praktikum12_DariusManurung/src/uji/DemoSumberDaya.java</file>
+            <file>file:/D:/Kumpulan%20Projek%20Pak%20Juni/Praktikum12_DariusManurung/Praktikum12_DariusManurung/src/koneksi/KoneksiDB.java</file>
+            <file>file:/D:/Kumpulan%20Projek%20Pak%20Juni/Praktikum12_DariusManurung/Praktikum12_DariusManurung/src/model/Kategori.java</file>
+            <file>file:/D:/Kumpulan%20Projek%20Pak%20Juni/Praktikum12_DariusManurung/Praktikum12_DariusManurung/src/akun/Sesi.java</file>
+            <file>file:/D:/Kumpulan%20Projek%20Pak%20Juni/Praktikum12_DariusManurung/Praktikum12_DariusManurung/src/akun/AkunDAO.java</file>
+            <file>file:/D:/Kumpulan%20Projek%20Pak%20Juni/Praktikum12_DariusManurung/Praktikum12_DariusManurung/src/dao/BarangDAOMemori.java</file>
+            <file>file:/D:/Kumpulan%20Projek%20Pak%20Juni/Praktikum12_DariusManurung/Praktikum12_DariusManurung/src/koneksi/UjiKoneksi.java</file>
+            <file>file:/D:/Kumpulan%20Projek%20Pak%20Juni/Praktikum12_DariusManurung/Praktikum12_DariusManurung/src/tampilan/FormLogin.java</file>
+        </group>
+    </open-files>
+</project-private>
